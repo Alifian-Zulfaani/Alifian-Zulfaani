@@ -7,9 +7,9 @@
 </a>
 
 <p>
-  <a href="https://alifian-zulfaani-portofolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/alifian-zulfaani"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://instagram.com/alifian.zulfaani"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://alifian-zulfaani-portofolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/alifian-zulfaani" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://instagram.com/alifian.zulfaani" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 <p>
@@ -24,7 +24,7 @@ _Passionate about building modern web applications, exploring the depths of arti
 
 ### 👨‍💻 About Me
 
-- 🌐 My Portfolio: **[alifian-zulfaani-portofolio.vercel.app](https://alifian-zulfaani-portofolio.vercel.app/)**
+- 🌐 My Portfolio: <a href="https://alifian-zulfaani-portofolio.vercel.app/" target="_blank">**alifian-zulfaani-portofolio.vercel.app**</a>
 - 🔭 I’m currently working on **exciting web and AI projects**
 - 🌱 I’m currently expanding my knowledge in **Advanced Machine Learning & Modern Web Frameworks (Nuxt.js, Next.js, Laravel 10+)**
 - 👯 I’m looking to collaborate on **Open Source Projects and Machine Learning Projects**
