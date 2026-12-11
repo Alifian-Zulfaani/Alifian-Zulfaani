@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%" role="img" aria-label="Clean Frontend Architecture Blueprint">
+  <style>
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -12; }
+    }
+    .flow-line {
+      animation: dashFlow 1.2s linear infinite;
+    }
+  </style>
+
+  <!-- Left Bento: Clean Architecture Layers -->
+  <rect x="0" y="0" width="692" height="390" rx="20" fill="#ffffff" />
+  <rect x="0.75" y="0.75" width="690.5" height="388.5" rx="19.5" fill="none" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="30" y="38" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0284c7">ARCHITECTURE BLUEPRINT</text>
+  <text x="30" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a">How I Structure Scalable Frontend Systems</text>
+  <rect x="524" y="24" width="138" height="24" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+  <text x="593" y="40" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#059669">EASY TO MANAGE</text>
+
+  
+      <g transform="translate(30, 84)">
+        <rect width="632" height="48" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+        <rect x="0" y="0" width="5" height="48" rx="2.5" fill="#0284c7" />
+        <text x="18" y="21" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0284c7">01</text>
+        <text x="44" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Pages &amp; Views</text>
+        <text x="44" y="39" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#475569">Route orchestration, auth middleware &amp; 100vh UX flows</text>
+        <g transform="translate(414, 12)">
+          <rect width="98" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+          <text x="49" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#0f172a">Nuxt Pages</text>
+        </g>
+        <g transform="translate(520, 12)">
+          <rect width="100" height="24" rx="6" fill="#f1f5f9" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1" />
+          <text x="50" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#0284c7">Next Router</text>
+        </g>
+      </g>
+      <line x1="60" y1="132" x2="60" y2="142" class="flow-line" stroke="#0284c7" stroke-width="2" stroke-dasharray="3 3" />
+      
+      <g transform="translate(30, 142)">
+        <rect width="632" height="48" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+        <rect x="0" y="0" width="5" height="48" rx="2.5" fill="#059669" />
+        <text x="18" y="21" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#059669">02</text>
+        <text x="44" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">UI Components</text>
+        <text x="44" y="39" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#475569">Reusable atomic primitives, data tables &amp; clean visual states</text>
+        <g transform="translate(414, 12)">
+          <rect width="98" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+          <text x="49" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#0f172a">shadcn/Radix</text>
+        </g>
+        <g transform="translate(520, 12)">
+          <rect width="100" height="24" rx="6" fill="#f1f5f9" stroke="#059669" stroke-opacity="0.45" stroke-width="1" />
+          <text x="50" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#059669">TanStack</text>
+        </g>
+      </g>
+      <line x1="60" y1="190" x2="60" y2="200" class="flow-line" stroke="#059669" stroke-width="2" stroke-dasharray="3 3" />
+      
+      <g transform="translate(30, 200)">
+        <rect width="632" height="48" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+        <rect x="0" y="0" width="5" height="48" rx="2.5" fill="#4f46e5" />
+        <text x="18" y="21" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#4f46e5">03</text>
+        <text x="44" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Composables &amp; Hooks</text>
+        <text x="44" y="39" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#475569">Decoupled reactive logic, filters, pagination &amp; state</text>
+        <g transform="translate(414, 12)">
+          <rect width="98" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+          <text x="49" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#0f172a">useFeature()</text>
+        </g>
+        <g transform="translate(520, 12)">
+          <rect width="100" height="24" rx="6" fill="#f1f5f9" stroke="#4f46e5" stroke-opacity="0.45" stroke-width="1" />
+          <text x="50" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#4f46e5">Pinia</text>
+        </g>
+      </g>
+      <line x1="60" y1="248" x2="60" y2="258" class="flow-line" stroke="#4f46e5" stroke-width="2" stroke-dasharray="3 3" />
+      
+      <g transform="translate(30, 258)">
+        <rect width="632" height="48" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+        <rect x="0" y="0" width="5" height="48" rx="2.5" fill="#d97706" />
+        <text x="18" y="21" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#d97706">04</text>
+        <text x="44" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Services &amp; Validation</text>
+        <text x="44" y="39" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#475569">Isolated API clients, SSO tokens &amp; schema guards</text>
+        <g transform="translate(414, 12)">
+          <rect width="98" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+          <text x="49" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#0f172a">ofetch/Axios</text>
+        </g>
+        <g transform="translate(520, 12)">
+          <rect width="100" height="24" rx="6" fill="#f1f5f9" stroke="#d97706" stroke-opacity="0.45" stroke-width="1" />
+          <text x="50" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#d97706">Zod</text>
+        </g>
+      </g>
+      <line x1="60" y1="306" x2="60" y2="316" class="flow-line" stroke="#d97706" stroke-width="2" stroke-dasharray="3 3" />
+      
+      <g transform="translate(30, 316)">
+        <rect width="632" height="48" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+        <rect x="0" y="0" width="5" height="48" rx="2.5" fill="#e11d48" />
+        <text x="18" y="21" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#e11d48">05</text>
+        <text x="44" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Types &amp; Contracts</text>
+        <text x="44" y="39" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.2" fill="#475569">Strict TypeScript DTOs &amp; shared domain interfaces</text>
+        <g transform="translate(414, 12)">
+          <rect width="98" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+          <text x="49" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#0f172a">Strict TS</text>
+        </g>
+        <g transform="translate(520, 12)">
+          <rect width="100" height="24" rx="6" fill="#f1f5f9" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1" />
+          <text x="50" y="16" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#e11d48">DTO Layer</text>
+        </g>
+      </g>
+      
+      
+
+  <!-- Right Bento: Engineering Principles -->
+  <rect x="708" y="0" width="492" height="390" rx="20" fill="#ffffff" />
+  <rect x="708.75" y="0.75" width="490.5" height="388.5" rx="19.5" fill="none" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <text x="734" y="38" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#4f46e5">ENGINEERING STANDARDS</text>
+  <text x="734" y="62" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a">What I Optimize For</text>
+
+  
+      <g transform="translate(734, 84)">
+        <rect width="436" height="60" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+        <circle cx="22" cy="30" r="6" fill="#059669" fill-opacity="0.2" stroke="#059669" stroke-width="1.5" />
+        <circle cx="22" cy="30" r="2.2" fill="#059669" />
+        <text x="40" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Reusable &amp; Modular by Design</text>
+        <text x="40" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Presentational components stay lean; logic lives in composables/.</text>
+      </g>
+      
+      <g transform="translate(734, 156)">
+        <rect width="436" height="60" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+        <circle cx="22" cy="30" r="6" fill="#0284c7" fill-opacity="0.2" stroke="#0284c7" stroke-width="1.5" />
+        <circle cx="22" cy="30" r="2.2" fill="#0284c7" />
+        <text x="40" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Zero-Spaghetti API &amp; DTO Layer</text>
+        <text x="40" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Endpoints isolated in services/ with strict TS &amp; Zod schemas.</text>
+      </g>
+      
+      <g transform="translate(734, 228)">
+        <rect width="436" height="60" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+        <circle cx="22" cy="30" r="6" fill="#4f46e5" fill-opacity="0.2" stroke="#4f46e5" stroke-width="1.5" />
+        <circle cx="22" cy="30" r="2.2" fill="#4f46e5" />
+        <text x="40" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Enterprise UX &amp; Edge-Case Care</text>
+        <text x="40" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Mobile-first layouts, server tables, SSO &amp; conditional actions.</text>
+      </g>
+      
+      <g transform="translate(734, 300)">
+        <rect width="436" height="60" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+        <circle cx="22" cy="30" r="6" fill="#d97706" fill-opacity="0.2" stroke="#d97706" stroke-width="1.5" />
+        <circle cx="22" cy="30" r="2.2" fill="#d97706" />
+        <text x="40" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Maintainable Team Conventions</text>
+        <text x="40" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Predictable folders, @antfu/eslint rules &amp; design system tokens.</text>
+      </g>
+      
+</svg>

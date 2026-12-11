@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="100%" role="img" aria-label="Alifian Zulfaani - Frontend Developer Bento Hero">
+  <defs>
+    <pattern id="dotGrid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#cbd5e1" opacity="0.65" />
+    </pattern>
+    <radialGradient id="glowBlue-light" cx="20%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowIndigo-light" cx="85%" cy="80%" r="65%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <clipPath id="leftCardClip-light">
+      <rect x="0" y="0" width="746" height="310" rx="20" />
+    </clipPath>
+    <clipPath id="rightCardClip-light">
+      <rect x="762" y="0" width="438" height="310" rx="20" />
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 0.95; }
+      50% { transform: scale(1.45); opacity: 0.4; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    .pulse-ring {
+      animation: pulseDot 2.2s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .float-badge {
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Left Hero Bento Card -->
+  <g clip-path="url(#leftCardClip-light)">
+    <rect x="0" y="0" width="746" height="310" rx="20" fill="#ffffff" />
+    <rect x="0" y="0" width="746" height="310" fill="url(#dotGrid-light)" />
+    <rect x="0" y="0" width="746" height="310" fill="url(#glowBlue-light)" />
+    <rect x="0" y="0" width="746" height="3.5" fill="url(#accentBar-light)" />
+    <rect x="0.75" y="0.75" width="744.5" height="308.5" rx="19.5" fill="none" stroke="#e2e8f0" stroke-width="1.5" />
+
+    <!-- Top Status Row -->
+    <g transform="translate(34, 30)">
+      <rect width="268" height="30" rx="15" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+      <circle class="pulse-ring" cx="18" cy="15" r="5" fill="#059669" />
+      <circle cx="18" cy="15" r="3.5" fill="#059669" />
+      <text x="32" y="19.5" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#059669">OPEN TO IMPACTFUL COLLABORATION</text>
+    </g>
+
+    <g transform="translate(546, 30)">
+      <g class="float-badge">
+        <rect width="166" height="30" rx="15" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" />
+        <text x="83" y="19.5" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0284c7">2+ YEARS FRONTEND</text>
+      </g>
+    </g>
+
+    <!-- Main Identity -->
+    <text x="34" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#0f172a">Alifian Zulfaani</text>
+    <text x="34" y="138" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="600" fill="#0284c7">Frontend Developer (2+ YOE) · Full-Stack Capable</text>
+
+    <text x="34" y="174" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#475569">
+      Turning complex requirements into scalable, maintainable web apps through clean separation of
+    </text>
+    <text x="34" y="197" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#475569">
+      <tspan font-weight="700" fill="#0f172a">components</tspan>, <tspan font-weight="700" fill="#0f172a">composables</tspan>, <tspan font-weight="700" fill="#0f172a">services</tspan>, and <tspan font-weight="700" fill="#0f172a">strict TypeScript types</tspan>.
+    </text>
+
+    <!-- Core Stack Pills -->
+    
+    <g transform="translate(34, 236)">
+      <rect width="75" height="28" rx="14" fill="#f1f5f9" stroke="#059669" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.2" fill="#059669" />
+      <text x="23" y="18" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0f172a">Vue 3</text>
+    </g>
+    <g transform="translate(119, 236)">
+      <rect width="82" height="28" rx="14" fill="#f1f5f9" stroke="#059669" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.2" fill="#059669" />
+      <text x="23" y="18" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0f172a">Nuxt 3</text>
+    </g>
+    <g transform="translate(211, 236)">
+      <rect width="75" height="28" rx="14" fill="#f1f5f9" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.2" fill="#0284c7" />
+      <text x="23" y="18" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0f172a">React</text>
+    </g>
+    <g transform="translate(296, 236)">
+      <rect width="89" height="28" rx="14" fill="#f1f5f9" stroke="#4f46e5" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.2" fill="#4f46e5" />
+      <text x="23" y="18" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0f172a">Next.js</text>
+    </g>
+    <g transform="translate(395, 236)">
+      <rect width="111" height="28" rx="14" fill="#f1f5f9" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.2" fill="#0284c7" />
+      <text x="23" y="18" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0f172a">TypeScript</text>
+    </g>
+    <g transform="translate(516, 236)">
+      <rect width="89" height="28" rx="14" fill="#f1f5f9" stroke="#e11d48" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.2" fill="#e11d48" />
+      <text x="23" y="18" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0f172a">Laravel</text>
+    </g>
+  </g>
+
+  <!-- Right Bento Card: Engineering Vitals -->
+  <g clip-path="url(#rightCardClip-light)">
+    <rect x="762" y="0" width="438" height="310" rx="20" fill="#ffffff" />
+    <rect x="762" y="0" width="438" height="310" fill="url(#glowIndigo-light)" />
+    <rect x="762.75" y="0.75" width="436.5" height="308.5" rx="19.5" fill="none" stroke="#e2e8f0" stroke-width="1.5" />
+
+    <!-- Header Bar -->
+    <circle cx="792" cy="30" r="5" fill="#e11d48" />
+    <circle cx="809" cy="30" r="5" fill="#d97706" />
+    <circle cx="826" cy="30" r="5" fill="#059669" />
+    <text x="844" y="34" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#64748b">engineer.profile.ts</text>
+
+    <line x1="762" y1="52" x2="1200" y2="52" stroke="#e2e8f0" stroke-width="1" />
+
+    <!-- 2x2 Mini Stat Bento inside Right Card -->
+    <g transform="translate(784, 70)">
+      <rect width="189" height="96" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+      <text x="16" y="30" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">EXPERIENCE</text>
+      <text x="16" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="800" fill="#0284c7">2+ Yrs</text>
+      <text x="16" y="83" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">Production Frontend</text>
+    </g>
+
+    <g transform="translate(989, 70)">
+      <rect width="189" height="96" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+      <text x="16" y="30" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">SYSTEMS SHIPPED</text>
+      <text x="16" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="800" fill="#059669">20+ Apps</text>
+      <text x="16" y="83" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569">65+ Modules &amp; Portals</text>
+    </g>
+
+    <g transform="translate(784, 180)">
+      <rect width="394" height="106" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+      <text x="16" y="25" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#4f46e5">ARCHITECTURAL SIGNATURE</text>
+      <text x="16" y="48" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#0f172a">
+        <tspan fill="#7c3aed">const</tspan> <tspan fill="#0284c7">stack</tspan> = [<tspan fill="#059669">'Vue/Nuxt'</tspan>, <tspan fill="#059669">'React/Next'</tspan>, <tspan fill="#059669">'Laravel'</tspan>]
+      </text>
+      <text x="16" y="69" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#0f172a">
+        <tspan fill="#7c3aed">const</tspan> <tspan fill="#0284c7">core</tspan> = [<tspan fill="#059669">'component'</tspan>, <tspan fill="#059669">'composable'</tspan>, <tspan fill="#059669">'service'</tspan>, <tspan fill="#059669">'type'</tspan>]
+      </text>
+      <text x="16" y="91" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#64748b">// Reusable, decoupled, type-safe &amp; easy to maintain</text>
+    </g>
+  </g>
+</svg>

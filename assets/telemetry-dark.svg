@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="100%" role="img" aria-label="Automated GitHub Telemetry">
+  <defs>
+    <clipPath id="langBarClip-dark">
+      <rect x="0" y="0" width="340" height="10" rx="5" />
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes blinkLive {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .live-dot { animation: blinkLive 2s ease-in-out infinite; }
+  </style>
+
+  <!-- Card 1: GitHub Activity Pulse -->
+  <rect x="0" y="0" width="404" height="270" rx="20" fill="#0f1624" />
+  <rect x="0.75" y="0.75" width="402.5" height="268.5" rx="19.5" fill="none" stroke="#1f2d45" stroke-width="1.5" />
+  <circle class="live-dot" cx="34" cy="34" r="4" fill="#34d399" />
+  <text x="46" y="38" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#34d399">GITHUB TELEMETRY</text>
+  <text x="28" y="61" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#f1f5f9">Live Repository Pulse</text>
+  <text x="376" y="38" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#64748b">2026-12-11</text>
+  
+      <g transform="translate(28, 78)">
+        <rect width="174" height="70" rx="12" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
+        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">PUBLIC REPOS</text>
+        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#38bdf8">11</text>
+      </g>
+      <g transform="translate(214, 78)">
+        <rect width="174" height="70" rx="12" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
+        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">TOTAL STARS</text>
+        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#fbbf24">10</text>
+      </g>
+      <g transform="translate(28, 160)">
+        <rect width="174" height="70" rx="12" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
+        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">FOLLOWERS</text>
+        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#34d399">3</text>
+      </g>
+      <g transform="translate(214, 160)">
+        <rect width="174" height="70" rx="12" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
+        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">PRIMARY FOCUS</text>
+        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#818cf8">TS / Vue</text>
+      </g>
+
+  <!-- Card 2: Language Footprint -->
+  <rect x="420" y="0" width="380" height="270" rx="20" fill="#0f1624" />
+  <rect x="420.75" y="0.75" width="378.5" height="268.5" rx="19.5" fill="none" stroke="#1f2d45" stroke-width="1.5" />
+  <text x="446" y="38" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">LANGUAGE MIX</text>
+  <text x="446" y="61" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#f1f5f9">Code Footprint (Public)</text>
+  <g transform="translate(446, 86)" clip-path="url(#langBarClip-dark)">
+    <rect width="340" height="10" rx="5" fill="#0b101b" />
+    <rect x="0" y="0" width="156" height="10" fill="#3178c6" /><rect x="156" y="0" width="116" height="10" fill="#f1e05a" /><rect x="272" y="0" width="24" height="10" fill="#41b883" /><rect x="296" y="0" width="17" height="10" fill="#e34c26" /><rect x="313" y="0" width="27" height="10" fill="#64748b" />
+  </g>
+  
+      <g transform="translate(446, 122)">
+        <circle cx="6" cy="-4" r="4.5" fill="#3178c6" />
+        <text x="18" y="0" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f1f5f9">TypeScript</text>
+        <text x="148" y="0" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">46%</text>
+      </g>
+      <g transform="translate(618, 122)">
+        <circle cx="6" cy="-4" r="4.5" fill="#f1e05a" />
+        <text x="18" y="0" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f1f5f9">JavaScript</text>
+        <text x="148" y="0" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">34%</text>
+      </g>
+      <g transform="translate(446, 150)">
+        <circle cx="6" cy="-4" r="4.5" fill="#41b883" />
+        <text x="18" y="0" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f1f5f9">Vue</text>
+        <text x="148" y="0" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">7%</text>
+      </g>
+      <g transform="translate(618, 150)">
+        <circle cx="6" cy="-4" r="4.5" fill="#e34c26" />
+        <text x="18" y="0" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f1f5f9">HTML</text>
+        <text x="148" y="0" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">5%</text>
+      </g>
+      <g transform="translate(446, 178)">
+        <circle cx="6" cy="-4" r="4.5" fill="#64748b" />
+        <text x="18" y="0" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f1f5f9">PLpgSQL</text>
+        <text x="148" y="0" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">5%</text>
+      </g>
+  <text x="446" y="242" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">Auto-synced daily via GitHub Actions</text>
+
+  <!-- Card 3: Active Public Repositories -->
+  <rect x="816" y="0" width="384" height="270" rx="20" fill="#0f1624" />
+  <rect x="816.75" y="0.75" width="382.5" height="268.5" rx="19.5" fill="none" stroke="#1f2d45" stroke-width="1.5" />
+  <text x="838" y="38" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#818cf8">RECENT ACTIVITY</text>
+  <text x="838" y="61" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#f1f5f9">Latest Public Builds</text>
+  
+      <g transform="translate(838, 78)">
+        <rect width="334" height="46" rx="10" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
+        <circle cx="18" cy="23" r="4.5" fill="#3178c6" />
+        <text x="32" y="21" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#f1f5f9">alfaratha-store</text>
+        <text x="32" y="36" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#94a3b8">TypeScript · Updated 2026-12-09</text>
+        <text x="320" y="27" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#fbbf24">★ 0</text>
+      </g>
+      <g transform="translate(838, 134)">
+        <rect width="334" height="46" rx="10" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
+        <circle cx="18" cy="23" r="4.5" fill="#3178c6" />
+        <text x="32" y="21" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#f1f5f9">AI-Personal-Finance-Tracker-BE</text>
+        <text x="32" y="36" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#94a3b8">TypeScript · Updated 2026-06-18</text>
+        <text x="320" y="27" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#fbbf24">★ 1</text>
+      </g>
+      <g transform="translate(838, 190)">
+        <rect width="334" height="46" rx="10" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
+        <circle cx="18" cy="23" r="4.5" fill="#3178c6" />
+        <text x="32" y="21" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#f1f5f9">AI-Personal-Finance-Tracker-FE</text>
+        <text x="32" y="36" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#94a3b8">TypeScript · Updated 2026-06-18</text>
+        <text x="320" y="27" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#fbbf24">★ 1</text>
+      </g>
+</svg>
