@@ -22,23 +22,23 @@
   
       <g transform="translate(28, 78)">
         <rect width="174" height="70" rx="12" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
-        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">PUBLIC REPOS</text>
-        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#38bdf8">11</text>
+        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">YEAR CONTRIBUTIONS</text>
+        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#34d399">124</text>
       </g>
       <g transform="translate(214, 78)">
         <rect width="174" height="70" rx="12" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
-        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">TOTAL STARS</text>
-        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#fbbf24">10</text>
+        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">COMMITS (12M)</text>
+        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#38bdf8">105</text>
       </g>
       <g transform="translate(28, 160)">
         <rect width="174" height="70" rx="12" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
-        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">FOLLOWERS</text>
-        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#34d399">3</text>
+        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">PUBLIC REPOS</text>
+        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#818cf8">11</text>
       </g>
       <g transform="translate(214, 160)">
         <rect width="174" height="70" rx="12" fill="#0b101b" stroke="#1f2d45" stroke-width="1" />
-        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">PRIMARY FOCUS</text>
-        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#818cf8">TS / Vue</text>
+        <text x="14" y="24" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748b">TOTAL STARS</text>
+        <text x="14" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#fbbf24">10</text>
       </g>
 
   <!-- Card 2: Language Footprint -->
@@ -48,7 +48,7 @@
   <text x="446" y="61" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#f1f5f9">Code Footprint (Public)</text>
   <g transform="translate(446, 86)" clip-path="url(#langBarClip-dark)">
     <rect width="340" height="10" rx="5" fill="#0b101b" />
-    <rect x="0" y="0" width="156" height="10" fill="#3178c6" /><rect x="156" y="0" width="116" height="10" fill="#f1e05a" /><rect x="272" y="0" width="24" height="10" fill="#41b883" /><rect x="296" y="0" width="17" height="10" fill="#e34c26" /><rect x="313" y="0" width="27" height="10" fill="#64748b" />
+    <rect x="0" y="0" width="156" height="10" fill="#3178c6" /><rect x="156" y="0" width="119" height="10" fill="#f1e05a" /><rect x="275" y="0" width="24" height="10" fill="#41b883" /><rect x="299" y="0" width="17" height="10" fill="#e34c26" /><rect x="316" y="0" width="24" height="10" fill="#64748b" />
   </g>
   
       <g transform="translate(446, 122)">
@@ -59,7 +59,7 @@
       <g transform="translate(618, 122)">
         <circle cx="6" cy="-4" r="4.5" fill="#f1e05a" />
         <text x="18" y="0" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f1f5f9">JavaScript</text>
-        <text x="148" y="0" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">34%</text>
+        <text x="148" y="0" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">35%</text>
       </g>
       <g transform="translate(446, 150)">
         <circle cx="6" cy="-4" r="4.5" fill="#41b883" />
