@@ -49,21 +49,30 @@ src/ (or app/)
 **Frontend & Full-Stack Core**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,ts,js,tailwind,pinia,vite,laravel,php,nodejs&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,ts,js,tailwind,pinia,vite,laravel,php,nodejs&theme=light" />
-    <img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,ts,js,tailwind,pinia,vite,laravel,php,nodejs&theme=dark" alt="Core Tech Stack" />
-  </picture>
+  <picture title="Vue.js"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue&theme=dark" /><img src="https://skillicons.dev/icons?i=vue&theme=light" height="44" alt="Vue.js" /></picture>
+  <picture title="Nuxt.js"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nuxtjs&theme=dark" /><img src="https://skillicons.dev/icons?i=nuxtjs&theme=light" height="44" alt="Nuxt.js" /></picture>
+  <picture title="React"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><img src="https://skillicons.dev/icons?i=react&theme=light" height="44" alt="React" /></picture>
+  <picture title="Next.js"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark" /><img src="https://skillicons.dev/icons?i=nextjs&theme=light" height="44" alt="Next.js" /></picture>
+  <picture title="TypeScript"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" /><img src="https://skillicons.dev/icons?i=ts&theme=light" height="44" alt="TypeScript" /></picture>
+  <picture title="JavaScript"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&theme=dark" /><img src="https://skillicons.dev/icons?i=js&theme=light" height="44" alt="JavaScript" /></picture>
+  <picture title="Tailwind CSS"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark" /><img src="https://skillicons.dev/icons?i=tailwind&theme=light" height="44" alt="Tailwind CSS" /></picture>
+  <picture title="Pinia"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pinia&theme=dark" /><img src="https://skillicons.dev/icons?i=pinia&theme=light" height="44" alt="Pinia" /></picture>
+  <picture title="Vite"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vite&theme=dark" /><img src="https://skillicons.dev/icons?i=vite&theme=light" height="44" alt="Vite" /></picture>
+  <picture title="Laravel"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel&theme=dark" /><img src="https://skillicons.dev/icons?i=laravel&theme=light" height="44" alt="Laravel" /></picture>
+  <picture title="PHP"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php&theme=dark" /><img src="https://skillicons.dev/icons?i=php&theme=light" height="44" alt="PHP" /></picture>
+  <picture title="Node.js"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark" /><img src="https://skillicons.dev/icons?i=nodejs&theme=light" height="44" alt="Node.js" /></picture>
 </p>
 
 **Database, Design & Daily Tools**
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,supabase,git,figma,postman,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,supabase,git,figma,postman,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,git,figma,postman,vscode&theme=dark" alt="Databases and Tools" />
-  </picture>
+  <picture title="PostgreSQL"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" /><img src="https://skillicons.dev/icons?i=postgres&theme=light" height="44" alt="PostgreSQL" /></picture>
+  <picture title="MySQL"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&theme=dark" /><img src="https://skillicons.dev/icons?i=mysql&theme=light" height="44" alt="MySQL" /></picture>
+  <picture title="Supabase"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase&theme=dark" /><img src="https://skillicons.dev/icons?i=supabase&theme=light" height="44" alt="Supabase" /></picture>
+  <picture title="Git"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark" /><img src="https://skillicons.dev/icons?i=git&theme=light" height="44" alt="Git" /></picture>
+  <picture title="Figma"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark" /><img src="https://skillicons.dev/icons?i=figma&theme=light" height="44" alt="Figma" /></picture>
+  <picture title="Postman"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman&theme=dark" /><img src="https://skillicons.dev/icons?i=postman&theme=light" height="44" alt="Postman" /></picture>
+  <picture title="VS Code"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark" /><img src="https://skillicons.dev/icons?i=vscode&theme=light" height="44" alt="VS Code" /></picture>
 </p>
 
 > **Also experienced with:** `UnoCSS` · `shadcn/ui & Radix` · `TanStack Table` · `Unovis` · `Zod` · `VeeValidate` · `CodeIgniter` · `Bruno` · `Google Stitch`
@@ -79,6 +88,8 @@ src/ (or app/)
 | [**MindLog-AI**](https://github.com/Alifian-Zulfaani/MindLog-AI) | `TypeScript` | AI-powered journaling and personal reflection web application |
 | [**My-Portofolio-2026**](https://github.com/Alifian-Zulfaani/My-Portofolio-2026) | `Vue` | Personal portfolio website showcasing frontend craft & interactions |
 | [**wazlink-admin-fe**](https://github.com/Alifian-Zulfaani/wazlink-admin-fe) ([BE](https://github.com/Alifian-Zulfaani/wazlink-admin-be)) | `Vue` `JavaScript` | Full-stack admin panel and API service integration |
+
+> *Note: Most of my formal/production work and enterprise client projects are hosted on private **GitLab** repositories.*
 
 ---
 
