@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none" role="img" aria-label="Codex">
+  <rect width="256" height="256" rx="60" fill="#242938" />
+  <defs>
+      <linearGradient id="cx-dark" x1="40" y1="40" x2="216" y2="216" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#10A37F" />
+        <stop offset="100%" stop-color="#38BDF8" />
+      </linearGradient>
+    </defs>
+    <!-- Clean hexagonal Codex terminal badge -->
+    <polygon points="128,36 206,81 206,175 128,220 50,175 50,81" fill="none" stroke="url(#cx-dark)" stroke-width="14" stroke-linejoin="round" />
+    <!-- Prompt >_ -->
+    <path d="M88 104 L118 128 L88 152" fill="none" stroke="#F1F5F9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="128" y1="154" x2="168" y2="154" stroke="#10A37F" stroke-width="16" stroke-linecap="round" />
+</svg>

@@ -66,30 +66,34 @@ src/ (or app/)
 **Database, Design & Daily Tools**
 
 <p>
-  <picture title="PostgreSQL"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" /><img src="https://skillicons.dev/icons?i=postgres&theme=light" height="44" alt="PostgreSQL" /></picture>
   <picture title="MySQL"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&theme=dark" /><img src="https://skillicons.dev/icons?i=mysql&theme=light" height="44" alt="MySQL" /></picture>
+  <picture title="PostgreSQL"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" /><img src="https://skillicons.dev/icons?i=postgres&theme=light" height="44" alt="PostgreSQL" /></picture>
   <picture title="Supabase"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase&theme=dark" /><img src="https://skillicons.dev/icons?i=supabase&theme=light" height="44" alt="Supabase" /></picture>
   <picture title="Git"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark" /><img src="https://skillicons.dev/icons?i=git&theme=light" height="44" alt="Git" /></picture>
   <picture title="Figma"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark" /><img src="https://skillicons.dev/icons?i=figma&theme=light" height="44" alt="Figma" /></picture>
   <picture title="Postman"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman&theme=dark" /><img src="https://skillicons.dev/icons?i=postman&theme=light" height="44" alt="Postman" /></picture>
+  <picture title="Bruno"><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/bruno-dark.svg" /><img src="./assets/icons/bruno-light.svg" height="44" alt="Bruno" /></picture>
   <picture title="VS Code"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark" /><img src="https://skillicons.dev/icons?i=vscode&theme=light" height="44" alt="VS Code" /></picture>
+  <picture title="Antigravity"><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/antigravity-dark.svg" /><img src="./assets/icons/antigravity-light.svg" height="44" alt="Antigravity" /></picture>
+  <picture title="Codex"><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/codex-dark.svg" /><img src="./assets/icons/codex-light.svg" height="44" alt="Codex" /></picture>
+  <picture title="Google Stitch"><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/stitch-dark.svg" /><img src="./assets/icons/stitch-light.svg" height="44" alt="Google Stitch" /></picture>
 </p>
 
-> **Also experienced with:** `UnoCSS` · `shadcn/ui & Radix` · `TanStack Table` · `Unovis` · `Zod` · `VeeValidate` · `CodeIgniter` · `Bruno` · `Google Stitch`
+> **Also experienced with:** `UnoCSS` · `shadcn/ui & Radix` · `TanStack Table` · `Unovis` · `Zod` · `VeeValidate` · `CodeIgniter`
 
 ---
 
 ### Selected Public Projects
 
-| Project | Stack | Overview |
-| :--- | :--- | :--- |
-| [**alfaratha-store**](https://github.com/Alifian-Zulfaani/alfaratha-store) | `React` `TypeScript` `Tailwind` `Supabase` | Modern commerce storefront & landing page built with mobile-first UX |
-| [**AI-Personal-Finance-Tracker**](https://github.com/Alifian-Zulfaani/AI-Personal-Finance-Tracker-FE) ([BE](https://github.com/Alifian-Zulfaani/AI-Personal-Finance-Tracker-BE)) | `TypeScript` `Full-Stack` | Decoupled frontend & backend for AI-assisted personal finance tracking |
-| [**MindLog-AI**](https://github.com/Alifian-Zulfaani/MindLog-AI) | `TypeScript` | AI-powered journaling and personal reflection web application |
-| [**My-Portofolio-2026**](https://github.com/Alifian-Zulfaani/My-Portofolio-2026) | `Vue` | Personal portfolio website showcasing frontend craft & interactions |
-| [**wazlink-admin-fe**](https://github.com/Alifian-Zulfaani/wazlink-admin-fe) ([BE](https://github.com/Alifian-Zulfaani/wazlink-admin-be)) | `Vue` `JavaScript` | Full-stack admin panel and API service integration |
+| Project                                                                                                                                                                          | Stack                                      | Overview                                                               |
+| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------- | :--------------------------------------------------------------------- |
+| [**alfaratha-store**](https://github.com/Alifian-Zulfaani/alfaratha-store)                                                                                                       | `React` `TypeScript` `Tailwind` `Supabase` | Modern commerce storefront & landing page built with mobile-first UX   |
+| [**AI-Personal-Finance-Tracker**](https://github.com/Alifian-Zulfaani/AI-Personal-Finance-Tracker-FE) ([BE](https://github.com/Alifian-Zulfaani/AI-Personal-Finance-Tracker-BE)) | `TypeScript` `Full-Stack`                  | Decoupled frontend & backend for AI-assisted personal finance tracking |
+| [**MindLog-AI**](https://github.com/Alifian-Zulfaani/MindLog-AI)                                                                                                                 | `TypeScript`                               | AI-powered journaling and personal reflection web application          |
+| [**My-Portofolio-2026**](https://github.com/Alifian-Zulfaani/My-Portofolio-2026)                                                                                                 | `Vue`                                      | Personal portfolio website showcasing frontend craft & interactions    |
+| [**wazlink-admin-fe**](https://github.com/Alifian-Zulfaani/wazlink-admin-fe) ([BE](https://github.com/Alifian-Zulfaani/wazlink-admin-be))                                        | `Vue` `JavaScript`                         | Full-stack admin panel and API service integration                     |
 
-> *Note: Most of my formal/production work and enterprise client projects are hosted on private **GitLab** repositories.*
+> _Note: Most of my formal/production work and enterprise client projects are hosted on private **GitLab** repositories._
 
 ---
 

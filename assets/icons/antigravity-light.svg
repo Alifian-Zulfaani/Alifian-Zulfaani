@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none" role="img" aria-label="Antigravity">
+  <rect width="256" height="256" rx="60" fill="#F4F2EE" />
+  <defs>
+      <linearGradient id="ag-light" x1="40" y1="210" x2="215" y2="45" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#4285F4" />
+        <stop offset="45%" stop-color="#38BDF8" />
+        <stop offset="80%" stop-color="#34D399" />
+        <stop offset="100%" stop-color="#FBBC05" />
+      </linearGradient>
+    </defs>
+    <!-- Curved levitating A-wing silhouette -->
+    <path d="M56 196 C78 140, 102 62, 128 52 C154 62, 178 140, 200 196 C183 185, 169 178, 156 177 C146 144, 137 110, 128 96 C119 110, 110 144, 100 177 C87 178, 73 185, 56 196 Z" fill="url(#ag-light)" />
+    <!-- Subtle inner spark orb -->
+    <circle cx="128" cy="146" r="14" fill="#1F2328" opacity="0.92" />
+</svg>

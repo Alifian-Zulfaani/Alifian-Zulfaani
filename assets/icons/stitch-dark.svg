@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none" role="img" aria-label="Google Stitch">
+  <rect width="256" height="256" rx="60" fill="#242938" />
+  <defs>
+      <linearGradient id="st-dark" x1="48" y1="48" x2="208" y2="208" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#4285F4" />
+        <stop offset="55%" stop-color="#60A5FA" />
+        <stop offset="100%" stop-color="#A855F7" />
+      </linearGradient>
+    </defs>
+    <!-- Interlocking woven UI frame / Stitch motif -->
+    <rect x="52" y="52" width="152" height="152" rx="34" fill="none" stroke="url(#st-dark)" stroke-width="14" stroke-dasharray="32 14" stroke-linecap="round" />
+    <!-- Central 4-point Gemini/Stitch Spark -->
+    <path d="M128 72 C131 104, 152 125, 184 128 C152 131, 131 152, 128 184 C125 152, 104 131, 72 128 C104 125, 125 104, 128 72 Z" fill="url(#st-dark)" />
+    <circle cx="128" cy="128" r="10" fill="#E2E8F0" />
+</svg>
