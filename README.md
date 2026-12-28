@@ -24,9 +24,9 @@
 I'm **Alifian Zulfaani**, a **Full Stack Developer** with **2+ years of professional Frontend experience** building modern, scalable web applications across **Vue**, **Nuxt**, **React**, and **Next.js** — backed by **Laravel** and **Node.js (Express / Prisma / Supabase)** on the server side.
 
 * **Work Experience:**
-  * **Frontend Developer** · [Esoftdream Solusi Bisnis](https://esoftdream.net) *(2025 – Present)* — Enterprise affiliate, commission-tax & SSO e-learning portals (`Nuxt 3`, `Vue 3`, `TypeScript`)
-  * **Frontend Developer** · [PT Synarch Sistem Teknologi](https://synarchdigital.com) *(2025 – 2026)* — Client web apps, interfaces & company web presence
-  * **Full Stack Developer** · [Semesta IT](https://semesta-it.com) *(2024 – 2026)* — End-to-end organizational portals & CMS platforms (`Laravel`, `Filament`, `MySQL`)
+  * **Frontend Developer** · <a href="https://esoftdream.net" target="_blank" rel="noopener noreferrer">Esoftdream Solusi Bisnis</a> *(2025 – Present)* — Enterprise affiliate, commission-tax & SSO e-learning portals (`Nuxt 3`, `Vue 3`, `TypeScript`)
+  * **Frontend Developer** · <a href="https://synarchdigital.com" target="_blank" rel="noopener noreferrer">PT Synarch Sistem Teknologi</a> *(2025 – 2026)* — Client web apps, interfaces & company web presence
+  * **Full Stack Developer** · <a href="https://semesta-it.com" target="_blank" rel="noopener noreferrer">Semesta IT</a> *(2024 – 2026)* — End-to-end organizational portals & CMS platforms (`Laravel`, `Filament`, `MySQL`)
 * **Engineering Approach:** I prioritize **simplicity, performance, and clean modular architecture** — keeping UI components, reactive logic (`composables`/`hooks`), API services, and strict TypeScript/Zod validation cleanly decoupled so systems remain effortless to maintain at scale.
 
 ---
@@ -114,7 +114,7 @@ I'm **Alifian Zulfaani**, a **Full Stack Developer** with **2+ years of professi
   </tr>
 </table>
 
-> _Note: Most of my formal/production work and enterprise client systems are hosted on private **GitLab** repositories, alongside Laravel + Filament portals such as [**IKASDA Madiun**](https://ikasda-madiun.com/) ([GitLab](https://gitlab.com/semesta.it/ikasda)) and [**ISR UPNYK**](https://ukm-isr.kemahasiswaan.upnyk.ac.id/) ([GitLab](https://gitlab.com/semesta.it/isr)). More case studies on [my portfolio](https://alifian-zulfaani-portofolio.vercel.app/projects)._
+> _Note: Most of my formal/production work and enterprise client systems are hosted on private **GitLab** repositories, alongside Laravel + Filament portals such as <a href="https://ikasda-madiun.com/" target="_blank" rel="noopener noreferrer"><strong>IKASDA Madiun</strong></a> (<a href="https://gitlab.com/semesta.it/ikasda" target="_blank" rel="noopener noreferrer">GitLab</a>) and <a href="https://ukm-isr.kemahasiswaan.upnyk.ac.id/" target="_blank" rel="noopener noreferrer"><strong>ISR UPNYK</strong></a> (<a href="https://gitlab.com/semesta.it/isr" target="_blank" rel="noopener noreferrer">GitLab</a>). More case studies on <a href="https://alifian-zulfaani-portofolio.vercel.app/projects" target="_blank" rel="noopener noreferrer">my portfolio</a>._
 
 ---
 
