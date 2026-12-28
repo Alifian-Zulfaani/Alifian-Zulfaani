@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 165" width="100%" role="img" aria-label="Alifian Zulfaani — Frontend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 165" width="100%" role="img" aria-label="Alifian Zulfaani — Full Stack Developer">
   <defs>
     <radialGradient id="topGlow-light" cx="50%" cy="42%" r="48%">
-      <stop offset="0%" stop-color="#0969da" stop-opacity="0.12" />
-      <stop offset="65%" stop-color="#0969da" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#0969da" stop-opacity="0" />
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.14" />
+      <stop offset="65%" stop-color="#0969da" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="dividerGrad-light" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#d0d7de" stop-opacity="0" />
-      <stop offset="25%" stop-color="#0969da" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#8250df" stop-opacity="0.55" />
+      <stop offset="25%" stop-color="#4f46e5" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#0969da" stop-opacity="0.6" />
       <stop offset="75%" stop-color="#1a7f37" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#d0d7de" stop-opacity="0" />
     </linearGradient>
@@ -33,25 +33,25 @@
     }
   </style>
 
-  <!-- Subtle background wash blending naturally into GitHub -->
+  <!-- Subtle radial glow blending into GitHub canvas -->
   <rect x="0" y="0" width="960" height="165" fill="url(#topGlow-light)" />
 
-  <!-- Subtle Status Pill -->
-  <g transform="translate(345, 16)">
-    <rect width="270" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <!-- Status Pill synced with Portfolio -->
+  <g transform="translate(324, 16)">
+    <rect width="312" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
     <circle class="pulse-ring" cx="16" cy="13" r="4.5" fill="#1a7f37" />
     <circle cx="16" cy="13" r="3" fill="#1a7f37" />
-    <text x="29" y="17" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#656d76">2+ YOE FRONTEND · OPEN TO COLLAB</text>
+    <text x="29" y="17" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#656d76">AVAILABLE FOR HIRE · 2+ YRS EXPERIENCE</text>
   </g>
 
   <!-- Main Heading -->
   <text x="480" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8" fill="#1f2328">
-    Alifian Zulfaani<tspan class="cursor" fill="#0969da">_</tspan>
+    Alifian Zulfaani<tspan class="cursor" fill="#4f46e5">_</tspan>
   </text>
 
-  <!-- Clean Subtitle -->
-  <text x="480" y="120" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#656d76">
-    <tspan fill="#0969da" font-weight="700">Frontend Developer</tspan> (Vue · Nuxt · React · Next.js)  <tspan fill="#8c959f">|</tspan>  <tspan fill="#bf3989" font-weight="600">Laravel</tspan>  <tspan fill="#8c959f">|</tspan>  Clean Architecture
+  <!-- Full-Stack Branding Subtitle -->
+  <text x="480" y="120" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="500" fill="#656d76">
+    <tspan fill="#4f46e5" font-weight="700">Full Stack Developer</tspan>  <tspan fill="#8c959f">·</tspan>  Vue · Nuxt · React · Next.js  <tspan fill="#8c959f">|</tspan>  <tspan fill="#0969da" font-weight="600">Laravel &amp; Node.js</tspan>
   </text>
 
   <!-- Subtle Gradient Hairline -->
